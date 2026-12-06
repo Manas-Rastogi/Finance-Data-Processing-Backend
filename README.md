@@ -41,6 +41,7 @@ Running This Locally
 You need Java 17 installed.
 
 Clone the repo first:
+___________________________________________________
 ---------------------------------------------------
 git clone https://github.com/Manas-Rastogi/Finance-Data-Processing-Backend.git
 
