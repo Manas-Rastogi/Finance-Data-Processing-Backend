@@ -175,6 +175,7 @@ DTO            — what goes in and what comes out
 Repository     — database queries
 Security       — JWT filter and security config
 Exception      — global error handling
+___________________________________________________
 ---------------------------------------------------
 What I Would Add With More Time
 ---------------------------------------------------
